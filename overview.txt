@@ -1,0 +1,4 @@
+Go is a statically typed, compiled programming language. 
+It is designed at Google by Robert Griesemer, Rob Pike, and Ken Thompson. 
+Go is syntactically similar to C, but with memory safety, garbage collection, and structural typing. Hi, I'm a Software Developer.
+Go is often used for building data pipelines, and other backend systems. Go is also used for cloud and server-side applications, as well as DevOps and site reliability engineering (SRE) tasks n8n.
