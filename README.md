@@ -4,7 +4,7 @@ A practical Go project created for personal development and to practice text pro
 
 ## Purpose
 
-This project was developed as a hands-on exercise to improve programming skills and explore text manipulation techniques in Go.
+This project was developed as a hands-on exercise to improve programming skills and explore text manipulation techniques in Go
 
 ## Features
 
